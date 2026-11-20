@@ -20,10 +20,10 @@ type ThemeValue = {
 const Context = createContext<ThemeValue | null>(null);
 export function ThemeProvider({ children }: React.PropsWithChildren) {
   const system = useColorScheme();
-  const [mode, setModeState] = useState<ThemeMode>('system');
+  const [mode, setModeState] = useState<ThemeMode>('dark');
   const [configTheme, setConfigTheme] = useState<LayoutTheme | null>(null);
   useEffect(() => {
-    storage.get<ThemeMode>('theme-mode', 'system').then(setModeState);
+    storage.get<ThemeMode>('theme-mode', 'dark').then(setModeState);
   }, []);
   const setMode = (m: ThemeMode) => {
     setModeState(m);

@@ -15,7 +15,7 @@ export default function RegisterScreen({ onComplete }: any) {
   const [phone, setPhone] = useState('');
   const [address, setAddress] = useState('');
   const [dob, setDob] = useState('');
-  const [gender, setGender] = useState<'Male' | 'Female' | 'Other'>('Other');
+  const [gender, setGender] = useState<'Male' | 'Female' | 'Other'>('Male');
   const [busy, setBusy] = useState(false);
 
   const submit = async () => {
@@ -52,7 +52,7 @@ export default function RegisterScreen({ onComplete }: any) {
 
   return (
     <Screen style={{ padding: 16 }}>
-      <View style={{ marginTop: 50, marginBottom: 30 }}>
+      <View style={{ marginTop: 20, marginBottom: 15 }}>
         <AppText size={30} bold color={colors.primary}>
           Tapza Care
         </AppText>
@@ -156,9 +156,9 @@ export default function RegisterScreen({ onComplete }: any) {
             numberOfLines={3}
             textAlignVertical="top"
             style={{
-              height: 55,
-              minHeight: 55,
-              paddingTop: 8,
+              height: 70,
+              minHeight: 70,
+              paddingTop: 10,
             }}
           />
 

@@ -27,7 +27,12 @@ export default function DoctorDetailsScreen({ route, navigation }: any) {
     Pathologist: 'pathologist',
     Pharmacist: 'pharmacist',
   };
-  if (!doctor) return <Screen>{/* <Loader /> */}</Screen>;
+  if (!doctor)
+    return (
+      <Screen>
+        <Loader />
+      </Screen>
+    );
   return (
     <Screen style={{ padding: 16 }}>
       <ScrollView>
