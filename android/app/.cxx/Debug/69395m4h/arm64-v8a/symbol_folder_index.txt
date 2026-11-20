@@ -1,0 +1,1 @@
+D:\APP\TapzaCare\TapzaNative\android\app\build\intermediates\cxx\Debug\69395m4h\obj\arm64-v8a

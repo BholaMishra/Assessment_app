@@ -1,0 +1,119 @@
+[
+  {
+    "id": "d1",
+    "name": "Dr. Ananya Sharma",
+    "specialty": "Cardiologist",
+    "photoUrl": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=500",
+    "feeInr": 700,
+    "languages": [
+      "English",
+      "Hindi",
+      "Telugu"
+    ],
+    "experience": "12 years experience",
+    "rating": 4.9,
+    "about": "Preventive cardiology and heart health with a patient-first approach."
+  },
+  {
+    "id": "d2",
+    "name": "Dr. Rahul Verma",
+    "specialty": "Dermatologist",
+    "photoUrl": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=500",
+    "feeInr": 550,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "experience": "9 years experience",
+    "rating": 4.8,
+    "about": "Clinical and cosmetic dermatology, acne and skin wellness."
+  },
+  {
+    "id": "d3",
+    "name": "Dr. Priya Reddy",
+    "specialty": "Pediatrician",
+    "photoUrl": "https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=500",
+    "feeInr": 600,
+    "languages": [
+      "English",
+      "Telugu",
+      "Hindi"
+    ],
+    "experience": "11 years experience",
+    "rating": 4.9,
+    "about": "Compassionate care for infants, children and adolescents."
+  },
+  {
+    "id": "d4",
+    "name": "Dr. Arjun Mehta",
+    "specialty": "General Physician",
+    "photoUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=500",
+    "feeInr": 450,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "experience": "15 years experience",
+    "rating": 4.7,
+    "about": "Preventive care, common illnesses and long-term health management."
+  },
+  {
+    "id": "d5",
+    "name": "Dr. Sana Khan",
+    "specialty": "Gynecologist",
+    "photoUrl": "https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=500",
+    "feeInr": 650,
+    "languages": [
+      "English",
+      "Hindi",
+      "Urdu"
+    ],
+    "experience": "10 years experience",
+    "rating": 4.8,
+    "about": "Women's health, prenatal care and wellness."
+  },
+  {
+    "id": "d6",
+    "name": "Dr. Kiran Rao",
+    "specialty": "Orthopedist",
+    "photoUrl": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=500",
+    "feeInr": 600,
+    "languages": [
+      "English",
+      "Telugu",
+      "Hindi"
+    ],
+    "experience": "14 years experience",
+    "rating": 4.8,
+    "about": "Joint, bone and sports injury care."
+  },
+  {
+    "id": "d7",
+    "name": "Dr. Meera Iyer",
+    "specialty": "Pathologist",
+    "photoUrl": "https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=500",
+    "feeInr": 350,
+    "languages": [
+      "English",
+      "Hindi",
+      "Telugu"
+    ],
+    "experience": "8 years experience",
+    "rating": 4.7,
+    "about": "Clinical pathology and diagnostic test consultation."
+  },
+  {
+    "id": "d8",
+    "name": "Dr. Kabir Sethi",
+    "specialty": "Pharmacist",
+    "photoUrl": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=500",
+    "feeInr": 250,
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "experience": "7 years experience",
+    "rating": 4.6,
+    "about": "Medication counselling and safe medicine-use guidance."
+  }
+]

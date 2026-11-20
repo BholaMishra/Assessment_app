@@ -1,0 +1,48 @@
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Gradle and Android build files
+.gradle/
+android/.gradle/
+android/build/
+android/app/build/
+
+# Other generated build folders
+build/
+dist/
+ios/build/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Log files
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE generated files
+.idea/
+.vscode/
+*.iml
+
+# Archives - do not include ZIP files
+*.zip
+**/*.zip
+
+# Ignore every Markdown file except root README.md
+*.md
+!/README.md
+
+# Android local machine configuration
+android/local.properties
+
+# Signing keys and credentials
+*.keystore
+*.jks

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "p1",
+    "issuedAt": "2026-11-18",
+    "doctorName": "Dr. Ananya Sharma",
+    "clinicName": "Tapza Clinic, Hyderabad",
+    "diagnosis": "Seasonal allergy",
+    "medicines": [
+      {
+        "id": "m1",
+        "name": "Cetirizine",
+        "dose": "10 mg · 1 tablet",
+        "days": 5,
+        "timing": [
+          "night"
+        ]
+      },
+      {
+        "id": "m2",
+        "name": "Vitamin C",
+        "dose": "500 mg · 1 tablet",
+        "days": 10,
+        "timing": [
+          "morning"
+        ]
+      },
+      {
+        "id": "m3",
+        "name": "Saline nasal spray",
+        "dose": "2 sprays",
+        "days": 5,
+        "timing": [
+          "morning",
+          "night"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p2",
+    "issuedAt": "2026-10-29",
+    "doctorName": "Dr. Rahul Verma",
+    "clinicName": "Tapza Clinic, Vijayawada",
+    "diagnosis": "Skin care follow-up",
+    "medicines": [
+      {
+        "id": "m4",
+        "name": "Moisturizer",
+        "dose": "Apply a thin layer",
+        "days": 14,
+        "timing": [
+          "morning"
+        ]
+      },
+      {
+        "id": "m5",
+        "name": "Topical cream",
+        "dose": "As prescribed",
+        "days": 7,
+        "timing": [
+          "night"
+        ]
+      }
+    ]
+  }
+]

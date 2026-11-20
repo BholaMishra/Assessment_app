@@ -1,0 +1,368 @@
+{
+  "normal": {
+    "version": 1,
+    "id": "normal",
+    "name": "Normal Day",
+    "theme": {
+      "primary": "#167D75",
+      "secondary": "#E5F4F1",
+      "background": "#F5F8FC",
+      "surface": "#FFFFFF",
+      "textPrimary": "#14243A",
+      "textSecondary": "#68788D",
+      "accent": "#F2A93B",
+      "festival": {
+        "name": "",
+        "greeting": "Good health starts with small steps",
+        "bannerImageUrl": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1200"
+      }
+    },
+    "tabs": [
+      {
+        "id": "home",
+        "label": "Home",
+        "icon": "home",
+        "screen": "home"
+      },
+      {
+        "id": "bookings",
+        "label": "Bookings",
+        "icon": "calendar-check",
+        "screen": "bookings"
+      },
+      {
+        "id": "prescriptions",
+        "label": "Medicines",
+        "icon": "pill",
+        "screen": "prescriptions"
+      },
+      {
+        "id": "profile",
+        "label": "Profile",
+        "icon": "user-round",
+        "screen": "profile"
+      }
+    ],
+    "sections": [
+      {
+        "id": "hero",
+        "type": "hero_banner",
+        "title": "Care that feels closer",
+        "subtitle": "Trusted doctors and thoughtful care, all in one place",
+        "background": {
+          "kind": "gradient",
+          "value": "#167D75|#55A99B"
+        },
+        "items": []
+      },
+      {
+        "id": "categories",
+        "type": "category_chips",
+        "title": "What do you need today?",
+        "background": {
+          "kind": "color",
+          "value": "#FFFFFF"
+        },
+        "items": [
+          {
+            "id": "consult",
+            "label": "Consult",
+            "icon": "stethoscope",
+            "specialty": "General Physician"
+          },
+          {
+            "id": "lab",
+            "label": "Lab tests",
+            "icon": "test-tube",
+            "specialty": "Pathologist"
+          },
+          {
+            "id": "pharmacy",
+            "label": "Pharmacy",
+            "icon": "pill",
+            "specialty": "Pharmacist"
+          },
+          {
+            "id": "vaccines",
+            "label": "Vaccines",
+            "icon": "syringe",
+            "specialty": "Pediatrics"
+          },
+          {
+            "id": "heart",
+            "label": "Heart care",
+            "icon": "heart-pulse",
+            "specialty": "Cardiologist"
+          }
+        ]
+      },
+      {
+        "id": "actions",
+        "type": "quick_actions",
+        "title": "Your care, simplified",
+        "background": {
+          "kind": "color",
+          "value": "#F5F8FC"
+        },
+        "items": [
+          {
+            "id": "book",
+            "label": "Book visit",
+            "icon": "calendar-plus",
+            "screen": "doctors"
+          },
+          {
+            "id": "prescriptions",
+            "label": "Prescriptions",
+            "icon": "file-text",
+            "screen": "prescriptions"
+          },
+          {
+            "id": "reminders",
+            "label": "Reminders",
+            "icon": "bell",
+            "screen": "reminders"
+          },
+          {
+            "id": "family",
+            "label": "Family",
+            "icon": "users",
+            "screen": "profile"
+          }
+        ]
+      },
+      {
+        "id": "services",
+        "type": "service_grid",
+        "title": "Popular services",
+        "background": {
+          "kind": "color",
+          "value": "#FFFFFF"
+        },
+        "items": [
+          {
+            "id": "s1",
+            "name": "General consultation",
+            "priceInr": 450,
+            "badge": "Popular",
+            "imageUrl": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600"
+          },
+          {
+            "id": "s2",
+            "name": "Blood test package",
+            "priceInr": 799,
+            "badge": "At home",
+            "imageUrl": "https://images.unsplash.com/photo-1582719471384-894fbb16e074?w=600"
+          },
+          {
+            "id": "s3",
+            "name": "Heart health check",
+            "priceInr": 1299,
+            "badge": "Save 15%",
+            "imageUrl": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=600"
+          },
+          {
+            "id": "s4",
+            "name": "Vaccination",
+            "priceInr": 599,
+            "imageUrl": "https://images.unsplash.com/photo-1603398938378-e54eab446dde?w=600"
+          }
+        ]
+      },
+      {
+        "id": "doctors",
+        "type": "doctor_carousel",
+        "title": "Doctors you can trust",
+        "background": {
+          "kind": "color",
+          "value": "#F5F8FC"
+        },
+        "items": []
+      },
+      {
+        "id": "offer",
+        "type": "offer_strip",
+        "title": "Your family's health deserves a little extra care",
+        "subtitle": "Book your first consultation today",
+        "background": {
+          "kind": "gradient",
+          "value": "#F2A93B|#F7CF7D"
+        },
+        "items": []
+      }
+    ]
+  },
+  "diwali": {
+    "version": 2,
+    "id": "diwali",
+    "name": "Diwali Celebration",
+    "theme": {
+      "primary": "#9A4D17",
+      "secondary": "#FFF0D9",
+      "background": "#FFF8EF",
+      "surface": "#FFFFFF",
+      "textPrimary": "#382416",
+      "textSecondary": "#806A58",
+      "accent": "#D89B27",
+      "festival": {
+        "name": "Diwali",
+        "greeting": "Wishing your family a healthy and joyful Diwali",
+        "bannerImageUrl": "https://images.unsplash.com/photo-1606293926075-69a00dbfde81?w=1200"
+      }
+    },
+    "tabs": [
+      {
+        "id": "home",
+        "label": "Home",
+        "icon": "home",
+        "screen": "home"
+      },
+      {
+        "id": "bookings",
+        "label": "Bookings",
+        "icon": "calendar-check",
+        "screen": "bookings"
+      },
+      {
+        "id": "prescriptions",
+        "label": "Medicines",
+        "icon": "pill",
+        "screen": "prescriptions"
+      },
+      {
+        "id": "profile",
+        "label": "Profile",
+        "icon": "user-round",
+        "screen": "profile"
+      }
+    ],
+    "sections": [
+      {
+        "id": "hero",
+        "type": "hero_banner",
+        "title": "A brighter, healthier Diwali",
+        "subtitle": "Celebrate with care, comfort and trusted doctors",
+        "background": {
+          "kind": "image",
+          "value": "https://images.unsplash.com/photo-1606293926075-69a00dbfde81?w=1200"
+        },
+        "items": []
+      },
+      {
+        "id": "offer",
+        "type": "offer_strip",
+        "title": "Festive health check-up from ₹799",
+        "subtitle": "A little care makes every celebration brighter",
+        "background": {
+          "kind": "gradient",
+          "value": "#D98A2B|#F2C46D"
+        },
+        "items": []
+      },
+      {
+        "id": "categories",
+        "type": "category_chips",
+        "title": "Explore festive care",
+        "background": {
+          "kind": "color",
+          "value": "#FFFFFF"
+        },
+        "items": [
+          {
+            "id": "consult",
+            "label": "Consult",
+            "icon": "stethoscope",
+            "specialty": "General Physician"
+          },
+          {
+            "id": "lab",
+            "label": "Lab tests",
+            "icon": "test-tube",
+            "specialty": "Pathologist"
+          },
+          {
+            "id": "pharmacy",
+            "label": "Pharmacy",
+            "icon": "pill",
+            "specialty": "Pharmacist"
+          },
+          {
+            "id": "vaccines",
+            "label": "Vaccines",
+            "icon": "syringe",
+            "specialty": "Pediatrics"
+          }
+        ]
+      },
+      {
+        "id": "doctors",
+        "type": "doctor_carousel",
+        "title": "Recommended doctors",
+        "background": {
+          "kind": "color",
+          "value": "#FFF8EF"
+        },
+        "items": []
+      },
+      {
+        "id": "services",
+        "type": "service_grid",
+        "title": "Festive wellness packages",
+        "background": {
+          "kind": "color",
+          "value": "#FFFFFF"
+        },
+        "items": [
+          {
+            "id": "s1",
+            "name": "Family wellness check",
+            "priceInr": 999,
+            "badge": "Festive offer",
+            "imageUrl": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600"
+          },
+          {
+            "id": "s2",
+            "name": "Diabetes screening",
+            "priceInr": 699,
+            "imageUrl": "https://images.unsplash.com/photo-1582719471384-894fbb16e074?w=600"
+          }
+        ]
+      },
+      {
+        "id": "actions",
+        "type": "quick_actions",
+        "title": "Quick access",
+        "background": {
+          "kind": "color",
+          "value": "#FFF8EF"
+        },
+        "items": [
+          {
+            "id": "book",
+            "label": "Book visit",
+            "icon": "calendar-plus",
+            "screen": "doctors"
+          },
+          {
+            "id": "prescriptions",
+            "label": "Prescriptions",
+            "icon": "file-text",
+            "screen": "prescriptions"
+          },
+          {
+            "id": "reminders",
+            "label": "Reminders",
+            "icon": "bell",
+            "screen": "reminders"
+          },
+          {
+            "id": "family",
+            "label": "Family",
+            "icon": "users",
+            "screen": "profile"
+          }
+        ]
+      }
+    ]
+  }
+}

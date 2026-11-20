@@ -1,0 +1,1 @@
+D:\APP\TapzaCare\TapzaNative\android\app\build\intermediates\cxx\RelWithDebInfo\3e1sh213\obj\arm64-v8a

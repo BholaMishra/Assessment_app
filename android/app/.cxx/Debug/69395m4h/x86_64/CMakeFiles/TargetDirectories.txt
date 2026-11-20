@@ -1,0 +1,15 @@
+D:/APP/TapzaCare/TapzaNative/android/app/.cxx/Debug/69395m4h/x86_64/CMakeFiles/appmodules.dir
+D:/APP/TapzaCare/TapzaNative/android/app/.cxx/Debug/69395m4h/x86_64/CMakeFiles/edit_cache.dir
+D:/APP/TapzaCare/TapzaNative/android/app/.cxx/Debug/69395m4h/x86_64/CMakeFiles/rebuild_cache.dir
+D:/APP/TapzaCare/TapzaNative/android/app/.cxx/Debug/69395m4h/x86_64/rnasyncstorage_autolinked_build/CMakeFiles/react_codegen_rnasyncstorage.dir
+D:/APP/TapzaCare/TapzaNative/android/app/.cxx/Debug/69395m4h/x86_64/rnasyncstorage_autolinked_build/CMakeFiles/edit_cache.dir
+D:/APP/TapzaCare/TapzaNative/android/app/.cxx/Debug/69395m4h/x86_64/rnasyncstorage_autolinked_build/CMakeFiles/rebuild_cache.dir
+D:/APP/TapzaCare/TapzaNative/android/app/.cxx/Debug/69395m4h/x86_64/safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir
+D:/APP/TapzaCare/TapzaNative/android/app/.cxx/Debug/69395m4h/x86_64/safeareacontext_autolinked_build/CMakeFiles/edit_cache.dir
+D:/APP/TapzaCare/TapzaNative/android/app/.cxx/Debug/69395m4h/x86_64/safeareacontext_autolinked_build/CMakeFiles/rebuild_cache.dir
+D:/APP/TapzaCare/TapzaNative/android/app/.cxx/Debug/69395m4h/x86_64/rnscreens_autolinked_build/CMakeFiles/react_codegen_rnscreens.dir
+D:/APP/TapzaCare/TapzaNative/android/app/.cxx/Debug/69395m4h/x86_64/rnscreens_autolinked_build/CMakeFiles/edit_cache.dir
+D:/APP/TapzaCare/TapzaNative/android/app/.cxx/Debug/69395m4h/x86_64/rnscreens_autolinked_build/CMakeFiles/rebuild_cache.dir
+D:/APP/TapzaCare/TapzaNative/android/app/.cxx/Debug/69395m4h/x86_64/rnsvg_autolinked_build/CMakeFiles/react_codegen_rnsvg.dir
+D:/APP/TapzaCare/TapzaNative/android/app/.cxx/Debug/69395m4h/x86_64/rnsvg_autolinked_build/CMakeFiles/edit_cache.dir
+D:/APP/TapzaCare/TapzaNative/android/app/.cxx/Debug/69395m4h/x86_64/rnsvg_autolinked_build/CMakeFiles/rebuild_cache.dir
