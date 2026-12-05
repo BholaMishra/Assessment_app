@@ -1,2 +1,2 @@
-import App from './src/App';
+import App from './srcc/App';
 export default App;
